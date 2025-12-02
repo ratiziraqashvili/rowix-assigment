@@ -1,13 +1,11 @@
 import Up from "./assets/Up.svg";
+import { Container } from "./components/container";
+import { Header } from "./components/header";
 
 export const ReasonsPage = () => {
   return (
-    <div className="rounded-2xl border border-[#1f1f1f] flex flex-col gap-4 p-4 mt-22">
-      <div className="py-[50px] pr-[300px] pl-[50px] bg-[#1A1A1A] rounded-2xl">
-        <h1 className="font-semibold text-[48px] uppercase text-[#f9efec] 2xl:whitespace-nowrap">
-          Reasons to Choose NexGen for Your Digital Journey
-        </h1>
-      </div>
+    <Container>
+     <Header heading={"Reasons to Choose NexGen for Your Digital Journey"} />
       <div className="flex flex-col md:flex-row gap-4">
         <div className="bg-[#1A1A1A] rounded-2xl p-[40px] space-y-7">
           <h2 className="font-medium text-[30px] uppercase">
@@ -65,6 +63,6 @@ export const ReasonsPage = () => {
           </div>
         </div>
       </div>
-    </div>
+    </Container>
   );
 };
