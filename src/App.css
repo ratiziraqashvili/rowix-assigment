@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#0F0F0F];
+  @apply text-white;
+}
+
