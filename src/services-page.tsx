@@ -10,7 +10,7 @@ export const ServicesPage = () => {
   return (
     <Container>
       <Header heading="our services" />
-      <div className="grid lg:grid-cols-2 lg:grid-rows-2 gap-4">
+      <div id="services" className="grid lg:grid-cols-2 lg:grid-rows-2 gap-4">
         <div className="bg-[#1A1A1A] rounded-2xl p-[80px] flex flex-col gap-10">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-5">
@@ -33,7 +33,7 @@ export const ServicesPage = () => {
             </p>
           </div>
           <div className="flex justify-end">
-            <h2 className="uppercase font-medium text-[30px]">
+            <h2 className="uppercase font-medium text-[30px] pt-11">
               starts from $1,500
             </h2>
           </div>

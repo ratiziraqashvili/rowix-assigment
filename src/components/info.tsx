@@ -2,7 +2,7 @@ import Up from "../assets/Up.svg";
 
 export const Info = () => {
   return (
-    <div className="mt-4 w-full rounded-2xl flex justify-between p-[20px] border border-[#1f1f1f]">
+    <div className="mt-4 w-full rounded-2xl flex justify-between p-[20px] border border-[#1f1f1f] overflow-scroll lg:overflow-hidden">
       <div className="bg-[#1a1a1a] flex flex-col py-[30px] px-[30px] rounded-2xl items-center">
         <span className="font-[Roboto_Mono] uppercase text-[18px] font-medium text-[#b3b3b2]">
           clients
