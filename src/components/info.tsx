@@ -1,4 +1,4 @@
-import Up from "../../public/Up.svg";
+import Up from "../assets/Up.svg";
 
 export const Info = () => {
   return (

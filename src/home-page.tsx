@@ -1,6 +1,6 @@
-import Image from "../public/Image.svg";
-import Button from "../public/Button.svg"
-import arrowButton from "../public/arrowButton.svg"
+import Image from "./assets/Image.svg";
+import Button from "./assets/Button.svg"
+import arrowButton from "./assets/arrowButton.svg"
 import { Info } from "./components/info";
 
 const services = [
@@ -14,7 +14,7 @@ const services = [
 
 export const HomePage = () => {
   return (
-    <section className="mt-4 p-6" id="home">
+    <section className="mt-4 py-6" id="home">
       <div className="flex flex-col lg:flex-row gap-[20px]">
         {/* Left Column - Main Content */}
         <div className="flex-1 flex flex-col gap-[20px]">

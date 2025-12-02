@@ -1,5 +1,5 @@
 import { MenuIcon } from "lucide-react";
-import Logo from "../../public/Logo.svg";
+import Logo from "../assets/Logo.svg";
 import { Button } from "./button";
 import { useState } from "react";
 
