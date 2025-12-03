@@ -4,7 +4,7 @@ import { QuestionContainer } from "./components/question-container";
 
 export const QuestionsAndForm = () => {
   return (
-    <div className="flex flex-col gap-[20px]">
+    <div className="flex flex-col gap-[20px] w-full">
       <div className="flex justify-between bg-[#1a1a1a] p-[50px] rounded-[16px]">
         <h1 className="text-[48px] uppercase font-semibold text-[#f9efec]">
           Frequently Asked Questions

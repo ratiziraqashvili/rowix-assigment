@@ -1,4 +1,5 @@
 import './App.css'
+import { FooterCard } from './components/footer-card'
 import { Navbar } from './components/navbar'
 import { HomePage } from './home-page'
 import { QuestionsAndForm } from './questions-and-form'
@@ -18,6 +19,8 @@ function App() {
       <WorksPage />
       <Testimonials />
       <QuestionsAndForm />
+      <FooterCard />
+      <FollowUs />
     </div>
   )
 }
