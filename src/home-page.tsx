@@ -16,9 +16,7 @@ export const HomePage = () => {
   return (
     <section className="mt-4 py-6" id="home">
       <div className="flex flex-col lg:flex-row gap-[20px]">
-        {/* Left Column - Main Content */}
         <div className="flex-1 flex flex-col gap-[20px]">
-          {/* Hero Section */}
           <div className="rounded-2xl border border-[#1C1C21] bg-[#1a1a1a] p-8 lg:p-12">
             <div className="flex flex-col gap-[20px]">
               <div className="flex flex-col lg:flex-row gap-4 items-start lg:items-center">
@@ -49,17 +47,14 @@ export const HomePage = () => {
             </div>
           </div>
           </div>
-
-          {/* Services Marquee */}
         </div>
 
-        {/* Right Column - Project Card */}
         <div className="w-full lg:w-[400px] rounded-2xl border border-[#1C1C21] bg-[#1A1A1A] flex flex-col overflow-hidden">
           <div className="relative flex-1 bg-[#0a0a0a]">
             <img src={Image} className="w-full h-full object-cover rounded-lg" alt="Estatein Real Estate" />
             <img className="absolute top-0 right-0" src={arrowButton} />
           </div>
-          <div className="bg-[#0f0f0f] p-[30px] border-t border-[#1C1C21]">
+          <div className="bg-[#1F1F1F] p-[30px] border-t border-[#1C1C21]">
             <h3 className="text-[22px] font-semibold uppercase text-[#f9efec] mb-2">
               Estatein Real Estate
             </h3>

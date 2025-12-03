@@ -51,7 +51,7 @@ export const Testimonials = () => {
           </span>
         </div>
       </div>
-      <div className="grid grid-cols-4 gap-[20px]">
+      <div className="grid grid-rows lg:grid-cols-4 gap-[20px]">
         {testimonialsData.map((testimonial, index) => (
           <Testimonial
             key={index}
