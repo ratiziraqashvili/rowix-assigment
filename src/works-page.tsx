@@ -10,7 +10,7 @@ import A_aura from "./assets/A-aura.svg";
 
 export const WorksPage = () => {
   return (
-    <section id="projects" className="flex flex-col gap-2">
+    <section id="projects" className="flex flex-col gap-2 mb-20">
       <div className="p-[50px] flex items-center justify-between bg-[#1A1A1A] rounded-2xl">
         <h1 className="uppercase font-semibold text-[48px]">our works</h1>
         <div className="flex items-center gap-2 cursor-pointer ">
@@ -22,9 +22,9 @@ export const WorksPage = () => {
       </div>
       <Container>
         <div className="flex flex-col gap-4">
-          <div className="flex flex-col items-center items-stretch justify-between lg:flex-row gap-2">
-            <div className="bg-[#1a1a1a] rounded-2xl flex-1 py-[60px] pl-[40px] flex flex-col gap-12">
-              <div className="flex gap-8">
+          <div className="grid lg:grid-cols-3 grid-row-3 lg:grid-row-1 gap-2">
+            <div className="bg-[#1a1a1a] rounded-2xl flex-1 py-[60px] pl-[40px] pr-[40px] flex flex-col gap-12">
+              <div className="flex justify-between">
                 <div className="gap-5 flex items-center">
                   <img src={Zenith} />
                   <span className="uppercase text-[#f9efec] text-[24px] font-medium">
@@ -50,7 +50,7 @@ export const WorksPage = () => {
                   textForDot="6 months"
                 />
               </div>
-              <div className=" w-[500px]">
+              <div className="w-full max-w-[500px]">
                 <span className="text-[18px] text-[#b3b3b2]">
                   An all-in-one health and wellness app that offers personalized
                   fitness plans, nutrition guidance, and virtual workout
@@ -58,10 +58,10 @@ export const WorksPage = () => {
                 </span>
               </div>
             </div>
-            <div className="flex-1">
-              <img src={ZenithImage} />
+            <div>
+              <img className="mx-auto lg:pt-10" src={ZenithImage} />
             </div>
-            <div className="flex flex-col flex-1 gap-4">
+            <div className="flex flex-col gap-4">
               <div className="bg-[#1A1A1A] p-[40px] rounded-[14px] flex flex-col gap-5">
                 <span className="uppercase font-medium text-[18px] #FFFFFF">
                   technologies used
@@ -87,9 +87,9 @@ export const WorksPage = () => {
               </div>
             </div>
           </div>
-          <div className="flex flex-col items-center items-stretch  justify-between lg:flex-row gap-2">
-            <div className="bg-[#1a1a1a] rounded-2xl flex-1 py-[60px] pl-[40px] flex flex-col gap-12">
-              <div className="flex gap-8">
+          <div className="grid lg:grid-cols-3 grid-row-3  lg:grid-row-1 gap-2">
+            <div className="bg-[#1a1a1a] rounded-2xl flex-1 py-[60px] px-[40px] flex flex-col gap-12">
+              <div className="flex justify-between">
                 <div className="gap-5 flex items-center">
                   <img src={A_aura} />
                   <span className="uppercase text-[#f9efec] text-[24px] font-medium">
@@ -115,15 +115,15 @@ export const WorksPage = () => {
                   textForDot="3 months"
                 />
               </div>
-              <div className=" w-[500px]">
+              <div className="w-full max-w-[500px]">
                 <span className="text-[18px] text-[#b3b3b2]">
                   A complete overhaul of a corporate website to enhance its
                   brand identity and user experience.
                 </span>
               </div>
             </div>
-            <div className="flex-1">
-              <img src={Ecommerce} />
+            <div>
+              <img className="mx-auto lg:pt-10" src={Ecommerce} />
             </div>
             <div className="flex flex-col flex-1 gap-4">
               <div className="bg-[#1A1A1A] p-[40px] rounded-[14px] flex flex-col gap-5">

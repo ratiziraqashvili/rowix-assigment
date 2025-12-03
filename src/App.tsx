@@ -3,6 +3,7 @@ import { Navbar } from './components/navbar'
 import { HomePage } from './home-page'
 import { ReasonsPage } from './reasons'
 import { ServicesPage } from './services-page'
+import { Testimonials } from './testimonials'
 import { WorksPage } from './works-page'
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
       <ReasonsPage />
       <ServicesPage />
       <WorksPage />
+      <Testimonials />
     </div>
   )
 }
