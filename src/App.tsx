@@ -1,6 +1,7 @@
 import './App.css'
 import { Navbar } from './components/navbar'
 import { HomePage } from './home-page'
+import { QuestionsAndForm } from './questions-and-form'
 import { ReasonsPage } from './reasons'
 import { ServicesPage } from './services-page'
 import { Testimonials } from './testimonials'
@@ -16,6 +17,7 @@ function App() {
       <ServicesPage />
       <WorksPage />
       <Testimonials />
+      <QuestionsAndForm />
     </div>
   )
 }
